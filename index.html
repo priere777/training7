@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="timer-container">
+        <h2 id="status-label">集中タイム</h2>
+        <div id="timer-display">25:00</div>
+        
+        <div class="controls">
+            <button id="start-btn">スタート</button>
+            <button id="reset-btn">リセット</button>
+        </div>
+        
+        <div class="counter">
+            完了回数: <span id="count-display">0</span>
+        </div>
+    </div>
+
+    <audio id="alarm-sound" src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+    
+   <audio id="bgm-sound" src="bgm.mp3" loop></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>

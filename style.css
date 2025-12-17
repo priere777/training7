@@ -1,0 +1,110 @@
+body {
+    font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* 上下中央 */
+    height: 100vh; /* 画面の高さに合わせる */
+    width: 100%;
+    background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    background-attachment: fixed;
+    overflow: hidden;
+    position: relative;
+}
+
+body.break-mode {
+    background: linear-gradient(180deg, #2c3e50 0%, #4b6cb7 100%);
+}
+
+/* 星の背景 */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: 
+        radial-gradient(1.5px 1.5px at 10% 20%, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 30% 50%, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 50% 80%, #ffffff, transparent),
+        radial-gradient(1px 1px at 70% 30%, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 90% 10%, #ffffff, transparent);
+    background-size: 100% 100%; 
+    opacity: 0.8;
+    z-index: 0;
+}
+
+.timer-container {
+    background-color: rgba(0, 0, 0, 0.4); 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    
+    /* 1.5回り小さく調整 */
+    width: 240px; 
+    padding: 30px;
+    
+    border-radius: 30px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    z-index: 1;
+    
+    /* スマホで上下中央を維持するためのマージン相殺 */
+    margin: auto;
+}
+
+h2 { 
+    color: #b0bec5; 
+    margin-bottom: 5px; 
+    font-size: 0.9rem; 
+    letter-spacing: 2px; 
+}
+
+#timer-display {
+    /* 数字も少し小さくしてバランスを調整 */
+    font-size: 3.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    margin: 10px 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.controls { 
+    display: flex; 
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 15px; 
+}
+
+button {
+    /* ボタンもコンパクトに */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+#start-btn {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+}
+
+#reset-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #cfd8dc;
+}
+
+.counter { 
+    margin-top: 20px; 
+    font-size: 0.8rem; 
+    color: #90a4ae; 
+}
+
+#count-display { 
+    font-weight: bold; 
+    color: #fff176; 
+    font-size: 1rem; 
+}
